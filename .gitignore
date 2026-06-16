@@ -1,0 +1,9 @@
+node_modules/
+.env
+.preview-data.json
+preview_server.py
+debug_real_data_server.py
+uploads/
+*.log
+backup_*.sql
+*.bak*
